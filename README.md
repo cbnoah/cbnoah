@@ -22,3 +22,9 @@
 - [PictoFlutterChat](https://github.com/cbnoah/PictoFlutterChat)
 
 #### If you want to contact me please do so using this mail : contact@cbnoah.com
+
+## Some stats
+
+![](http://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=cbnoah&theme=github_dark) 
+
+![](http://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=cbnoah&theme=github_dark)
