@@ -19,6 +19,7 @@
 </p>
 
 ## ⚡ What am I working on ?
+- [My Portfolio](https://github.com/cbnoah/portfolio)
 - [PictoFlutterChat](https://github.com/cbnoah/PictoFlutterChat)
 
 #### If you want to contact me please do so using this mail : contact@cbnoah.com
