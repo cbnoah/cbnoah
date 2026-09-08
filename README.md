@@ -21,7 +21,9 @@
 ## ⚡ What am I working on ?
 - [PictoFlutterChat](https://github.com/cbnoah/PictoFlutterChat)
 
-#### If you want to contact me please do so using this mail : contact@cbnoah.com
+#### If you want to contact me please do so using this mail : contact@cbnoah.com 
+##### OR
+#### Fill out the form in the contact section of my portfolio : www.cbnoah.com 
 
 ## Some stats
 
